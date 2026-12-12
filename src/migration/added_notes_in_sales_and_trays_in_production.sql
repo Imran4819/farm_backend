@@ -1,0 +1,2 @@
+ALTER TABLE egg_farm_production_logs
+ADD COLUMN IF NOT EXISTS trays DOUBLE PRECISION DEFAULT 0;
