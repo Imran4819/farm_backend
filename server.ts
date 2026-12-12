@@ -10,6 +10,7 @@ const start = async () => {
       await sequelize.query("ALTER TABLE clients DROP COLUMN IF EXISTS user_id;");
       const clientScopedTables = [
         "users",
+        "otps",
         "egg_farm_sheds",
         "egg_farm_inventory",
         "egg_farm_sales",

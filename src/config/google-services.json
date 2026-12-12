@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "773291642157",
+    "project_id": "farm-management-3df45",
+    "storage_bucket": "farm-management-3df45.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:773291642157:android:fe3b317cc757ee03cb17a4",
+        "android_client_info": {
+          "package_name": "com.example.farm_management"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCL0JCeJjwvYUDkSCkwDpAbb4v7_kB259Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:773291642157:android:7813d2e38d7fed7bcb17a4",
+        "android_client_info": {
+          "package_name": "com.farmmanagement"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCL0JCeJjwvYUDkSCkwDpAbb4v7_kB259Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

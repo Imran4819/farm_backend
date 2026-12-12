@@ -6,6 +6,7 @@ import authRoutes from "./src/routes/auth.route";
 import clientRoutes from "./src/routes/client.route";
 import eggFarmRoutes from "./src/routes/egg_farm.routes";
 import healthRoutes from "./src/routes/health.route";
+import otpRoutes from "./src/routes/otp.routes";
 
 dotenv.config();
 
@@ -37,5 +38,6 @@ app.register(fastifyMultipart, { limits: { fileSize: 15 * 1024 * 1024 } });
 
 app.register(healthRoutes);
 app.register(authRoutes, { prefix: "/auth" });
+app.register(otpRoutes, { prefix: "/otp" });
 app.register(eggFarmRoutes, { prefix: "/egg-farm" });
 app.register(clientRoutes, { prefix: "/client" });
